@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login - Car App</title>
+  <link rel="stylesheet" href="style.css">
+  <style>button {
+    width: 100%;
+    height: 30px;
+    background: rgb(125, 125, 235);
+    color: white;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+.A{
+  background-color: whitesmoke;
+  align-content: center;
+  padding: 30px;
+  border-radius: 20px;
+  width: 40%;
+  
+}
+button:hover {
+    background: #07001f;
+}
+body {
+    background: url(./index.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+ footer{
+            color: whitesmoke;
+        }
+
+</style>
+</head>
+<body align="center">
+  <h1>CaROnLiNe</h1>
+
+  <h3>Login / Register</h3>
+  <center>
+  <div class="A">
+  <p>Username
+  <input id="username" placeholder="Username" /><br><br>
+  Password
+  <input id="password" type="password" placeholder="Password" /><br>
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button></p></div></center>
+  <p id="message"></p>
+
+  <script src="auth.js"></script>
+</body>
+  <footer>
+    <h5>Copyrights@CaR.oNlInE</h5>
+    <h6>Contact-car.online@gmail.com</h6>
+</footer>
+
+</html>

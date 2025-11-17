@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Car Management</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="auth.js"></script>
+  <style>
+     body {
+            background:url(./user.jpg) no-repeat;
+            background-size: cover;
+            background-position: center;
+            backdrop-filter: blur(5px);
+            min-height: 95vh;
+        }
+        
+
+
+        h1 {
+            color: antiquewhite;
+            text-align: center;
+        }
+        h2{
+            color: gray;
+        }
+        button {
+            color: blueviolet;
+            background-color: #c9d6ff;
+            padding: 5px;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            border: none;
+        }
+        button:hover {
+            text-decoration: underline;
+            color: blue;
+        }
+
+        footer{
+            color: whitesmoke;
+        }
+  </style>
+
+</head>
+<body>
+  <h1>🚗 CaROnLiNe</h1>
+  
+  <div class="form">
+    <input id="brand" placeholder="Brand" />
+    <input id="model" placeholder="Model" />
+    <input id="year" type="number" placeholder="Year" />
+    <input id="price" type="number" placeholder="Price" />
+    <input id="image" placeholder="Image URL" />
+    <button onclick="addCar()">Add Car</button>
+  </div>
+
+  <div id="car-list" class="car-list"></div>
+  <script>
+    if (!localStorage.getItem("user")) {
+      window.location.href = "login.html";
+    }
+  </script>
+  <button onclick="logout()">Logout</button>
+
+  
+  <script src="script.js"></script>
+  <footer>
+    <h5>Copyrights@CaR.oNlInE</h5>
+    <h6>Contact-car.online@gmail.com</h6>
+</footer>
+</body>
+</html>
